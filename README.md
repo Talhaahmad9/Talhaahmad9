@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://talhaahmad.me/avatar.png" height="120" style="border-radius: 50%" />
+<img src="https://talhaahmad.me/avatar.png" height="120" />
 
 # Talha Ahmad
 
-**Full-Stack Developer · Next.js · TypeScript · Node.js**
+**Full-Stack Developer · AI Engineering · Python · TypeScript**
 
 2× Hackathon Winner &nbsp;·&nbsp; Open to Remote Roles &nbsp;·&nbsp; Karachi, Pakistan
 
@@ -18,54 +18,88 @@
 
 ## About
 
-I'm a Full-Stack Developer and CS student at IoBM, Karachi (graduating 2027), building and shipping real production applications end-to-end.
+I'm a Full-Stack Developer and CS student at IoBM, Karachi, graduating in 2027. I build and ship production applications end-to-end, with a growing focus on reliable AI systems and reusable developer tooling.
 
-My recent work spans a live SaaS with automated WhatsApp reminders, a real-time multiplayer trading simulation, and a multi-agent AI system that won 1st place at IBA Karachi's Hackfest × Datathon 2026 — competing against teams from LUMS, NUST, and other top universities.
+I recently published **LLM Project Generator**, a Python package that creates tested terminal chatbot projects for Groq, Google Gemini, OpenAI, and Anthropic Claude. It includes provider-specific templates, deterministic tests, CI, secure configuration, and trusted PyPI publishing.
 
-I'm actively looking for **remote full-stack roles** where I can contribute and grow.
+My other work includes a live SaaS with automated WhatsApp reminders, a real-time multiplayer trading simulation, and a multi-agent AI system that won 1st place at IBA Karachi's Hackfest × Datathon 2026.
+
+I'm open to remote **full-stack and AI engineering roles** where I can contribute, learn, and ship meaningful products.
+
+---
+
+## Featured Project
+
+### ⚡ LLM Project Generator
+
+Generate a tested terminal LLM chatbot project with one command:
+
+```bash
+uvx llm-project-generator init my-chatbot
+```
+
+- Supports Groq, Google Gemini, OpenAI, and Anthropic Claude
+- Interactive or explicit provider selection
+- Pydantic-validated configuration and data contracts
+- Deterministic tests without consuming API credits
+- CI, TestPyPI, PyPI, and trusted publishing
+- Secure environment-variable configuration
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-14213d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Talhaahmad9/llm-project-generator)
+[![PyPI](https://img.shields.io/badge/PyPI-Package-fca311?style=for-the-badge&logo=pypi&logoColor=000)](https://pypi.org/project/llm-project-generator/)
 
 ---
 
 ## Tech Stack
 
 #### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-14213d?style=flat-square&logo=javascript&logoColor=fca311)
-![TypeScript](https://img.shields.io/badge/TypeScript-14213d?style=flat-square&logo=typescript&logoColor=fca311)
-![Python](https://img.shields.io/badge/Python-14213d?style=flat-square&logo=python&logoColor=fca311)
 
-#### Frontend
+![Python](https://img.shields.io/badge/Python-14213d?style=flat-square&logo=python&logoColor=fca311)
+![TypeScript](https://img.shields.io/badge/TypeScript-14213d?style=flat-square&logo=typescript&logoColor=fca311)
+![JavaScript](https://img.shields.io/badge/JavaScript-14213d?style=flat-square&logo=javascript&logoColor=fca311)
+
+#### AI Engineering
+
+![Pydantic AI](https://img.shields.io/badge/Pydantic_AI-14213d?style=flat-square&logo=pydantic&logoColor=fca311)
+![Pydantic](https://img.shields.io/badge/Pydantic-14213d?style=flat-square&logo=pydantic&logoColor=fca311)
+![LangGraph](https://img.shields.io/badge/LangGraph-14213d?style=flat-square&logoColor=fca311)
+![LangChain](https://img.shields.io/badge/LangChain-14213d?style=flat-square&logo=langchain&logoColor=fca311)
+![Gemini](https://img.shields.io/badge/Google_Gemini-14213d?style=flat-square&logo=google&logoColor=fca311)
+![OpenAI](https://img.shields.io/badge/OpenAI-14213d?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-14213d?style=flat-square&logo=anthropic&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-14213d?style=flat-square&logoColor=fca311)
+
+#### Full-Stack Development
+
 ![Next.js](https://img.shields.io/badge/Next.js-14213d?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-14213d?style=flat-square&logo=react&logoColor=fca311)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14213d?style=flat-square&logo=tailwindcss&logoColor=fca311)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-14213d?style=flat-square&logo=framer&logoColor=fca311)
-![Zustand](https://img.shields.io/badge/Zustand-14213d?style=flat-square&logoColor=fca311)
-
-#### Backend
 ![Node.js](https://img.shields.io/badge/Node.js-14213d?style=flat-square&logo=nodedotjs&logoColor=fca311)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14213d?style=flat-square&logo=tailwindcss&logoColor=fca311)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-14213d?style=flat-square&logo=socketdotio&logoColor=white)
-![NextAuth](https://img.shields.io/badge/NextAuth_v5-14213d?style=flat-square&logo=nextdotjs&logoColor=white)
+![NextAuth](https://img.shields.io/badge/NextAuth-14213d?style=flat-square&logo=nextdotjs&logoColor=white)
 
-#### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-14213d?style=flat-square&logo=mongodb&logoColor=fca311)
+#### Data and Infrastructure
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-14213d?style=flat-square&logo=postgresql&logoColor=fca311)
+![MongoDB](https://img.shields.io/badge/MongoDB-14213d?style=flat-square&logo=mongodb&logoColor=fca311)
 ![Supabase](https://img.shields.io/badge/Supabase-14213d?style=flat-square&logo=supabase&logoColor=fca311)
-
-#### AI & Agents
-![LangGraph](https://img.shields.io/badge/LangGraph-14213d?style=flat-square&logoColor=fca311)
-![LangChain](https://img.shields.io/badge/LangChain.js-14213d?style=flat-square&logoColor=fca311)
-![Gemini](https://img.shields.io/badge/Google_Gemini_API-14213d?style=flat-square&logo=google&logoColor=fca311)
-![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-14213d?style=flat-square&logo=vercel&logoColor=white)
-
-#### Infrastructure
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14213d?style=flat-square&logo=githubactions&logoColor=fca311)
+![PyPI](https://img.shields.io/badge/PyPI-14213d?style=flat-square&logo=pypi&logoColor=fca311)
+![uv](https://img.shields.io/badge/uv-14213d?style=flat-square&logoColor=fca311)
+![Pytest](https://img.shields.io/badge/pytest-14213d?style=flat-square&logo=pytest&logoColor=fca311)
 ![Vercel](https://img.shields.io/badge/Vercel-14213d?style=flat-square&logo=vercel&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-14213d?style=flat-square&logo=railway&logoColor=white)
-![Cloudflare R2](https://img.shields.io/badge/Cloudflare_R2-14213d?style=flat-square&logo=cloudflare&logoColor=fca311)
 
 ---
 
-## Projects
+## Other Projects
 
-From live SaaS to real-time multiplayer systems and hackathon-winning AI — see everything I've shipped at **[talhaahmad.me](https://talhaahmad.me)**.
+- **Multi-Agent Narrative Simulation Engine** — A production-oriented framework for coherent autonomous AI narratives.
+- **Stock Challenge** — A real-time multiplayer stock-trading simulation with live rounds, leaderboards, and administration tools.
+- **NextForge** — A security-focused Next.js starter with authentication and database flexibility.
+- **StayDue** — Automated WhatsApp reminders and end-to-end business workflows.
+
+Explore everything at **[talhaahmad.me](https://talhaahmad.me)**.
 
 ---
 
@@ -79,8 +113,9 @@ From live SaaS to real-time multiplayer systems and hackathon-winning AI — see
 
 <div align="center">
 
-**Open to remote full-stack roles — let's build something.**
+**Open to remote full-stack and AI engineering roles — let's build something.**
 
-[![Portfolio](https://img.shields.io/badge/talhaahmad.me-fca311?style=for-the-badge&logoColor=000)](https://talhaahmad.me) &nbsp; [![Email](https://img.shields.io/badge/Get_In_Touch-14213d?style=for-the-badge&logoColor=white)](mailto:hi.talhaahmad@gmail.com)
+[![Portfolio](https://img.shields.io/badge/talhaahmad.me-fca311?style=for-the-badge&logoColor=000)](https://talhaahmad.me)
+[![Email](https://img.shields.io/badge/Get_In_Touch-14213d?style=for-the-badge&logoColor=white)](mailto:hi.talhaahmad@gmail.com)
 
 </div>
