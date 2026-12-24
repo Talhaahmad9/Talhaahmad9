@@ -3,7 +3,7 @@
 <details>
 <summary>Read this page as text</summary>
 
-I'm Talha, a full-stack developer and computer science student in Karachi. I'm open to remote full-stack and AI engineering work. You can find me at [talhaahmad.me](https://talhaahmad.me), on [LinkedIn](https://linkedin.com/in/talha-ahmad9) or at [talha@talhaahmad.me](mailto:talha@talhaahmad.me).
+I'm Talha, a full-stack developer and computer science student. I'm open to remote full-stack and AI engineering work. You can find me at [talhaahmad.me](https://talhaahmad.me), on [LinkedIn](https://linkedin.com/in/talha-ahmad9) or at [talha@talhaahmad.me](mailto:talha@talhaahmad.me).
 
 ### Things I've built
 
