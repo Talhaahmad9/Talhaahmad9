@@ -22,12 +22,10 @@ uvx llm-project-generator init my-chatbot
 
 ## What I work with
 
-| | |
-|---|---|
-| **Web** | Next.js, React, TypeScript, Node.js, Tailwind CSS, Socket.IO |
-| **AI** | Python, LangGraph, LangChain, Pydantic AI, Gemini, OpenAI, Anthropic, Groq |
-| **Data** | PostgreSQL, MongoDB, Supabase |
-| **Hosting and testing** | Vercel, Railway, GitHub Actions, pytest |
+- **Web:** Next.js, React, TypeScript, Node.js, Tailwind CSS, Socket.IO
+- **AI:** Python, LangGraph, LangChain, Pydantic AI, Gemini, OpenAI, Anthropic, Groq
+- **Data:** PostgreSQL, MongoDB, Supabase
+- **Hosting and testing:** Vercel, Railway, GitHub Actions, pytest
 
 ## Hackathons
 
