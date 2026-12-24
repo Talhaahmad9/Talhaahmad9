@@ -1,10 +1,13 @@
 <p align="center"><a href="https://youtu.be/jftCSH81yEU"><img src="story-hero.svg" width="100%" align="top" alt="From idea to launch. Talha Ahmad, full-stack developer. I build web apps with AI inside. Play the film."></a><a href="https://github.com/Talhaahmad9/GenAi_DSS"><img src="story-ai.svg" width="25%" align="top" alt="AI features: characters act out a story"></a><a href="https://talhaahmad.me"><img src="story-store.svg" width="25%" align="top" alt="Online stores: straight to the courier"></a><a href="https://github.com/Talhaahmad9/stock-challenge"><img src="story-live.svg" width="25%" align="top" alt="Live apps: a game for 60 to 70 players"></a><a href="https://talhaahmad.me"><img src="story-launch.svg" width="25%" align="top" alt="Put it live: hosting, database and domain"></a></p>
 
-I'm Talha, a full-stack developer and computer science student in Karachi. I build web apps from the first idea to launch, which covers the pages, the server, the database and the hosting, and I add AI features where they help. Most of my work is in Next.js, TypeScript and Python.
+I'm Talha, a full-stack developer and computer science student in Karachi. I'm open to remote full-stack and AI engineering work. Click any picture to open the project.
 
-I'm open to remote full-stack and AI engineering work. You can see more at [talhaahmad.me](https://talhaahmad.me), find me on [LinkedIn](https://linkedin.com/in/talha-ahmad9) or write to [hi.talhaahmad@gmail.com](mailto:hi.talhaahmad@gmail.com).
+<p align="center"><a href="https://github.com/Talhaahmad9/llm-project-generator"><img src="p-llm.svg" width="100%" align="top" alt="LLM Project Generator. One command sets up a tested chatbot project for Groq, Gemini, OpenAI or Claude. Python package on PyPI."></a><a href="https://github.com/Talhaahmad9/GenAi_DSS"><img src="p-sim.svg" width="58%" align="top" alt="Multi-Agent Simulation Engine. AI characters work through a mystery. First place at IBA Karachi, with my team."></a><a href="https://github.com/Talhaahmad9/stock-challenge"><img src="p-market.svg" width="42%" align="top" alt="Market Mayhem. A live trading game I built for a student competition."></a><a href="https://github.com/Talhaahmad9/nextforge"><img src="p-forge.svg" width="42%" align="top" alt="NextForge. A Next.js starter with login built in. Pick your database."></a><a href="https://github.com/Talhaahmad9/stow"><img src="p-stow.svg" width="58%" align="top" alt="Stow. An Android app to save things now and sort them later. Built to learn React Native."></a><img src="stack.svg" width="100%" align="top" alt="What I work with. The full list is in the text version below."><img src="wins.svg" width="100%" align="top" alt="First place, twice, both with my team. Hackfest × Datathon 2026 at IBA Karachi, 88/100. Guilty By Data at FAST-NUCES Karachi, 836/1000."><a href="https://talhaahmad.me"><img src="to-site.svg" width="33.333%" align="top" alt="Website"></a><a href="https://linkedin.com/in/talha-ahmad9"><img src="to-linkedin.svg" width="33.333%" align="top" alt="LinkedIn"></a><a href="mailto:hi.talhaahmad@gmail.com"><img src="to-email.svg" width="33.333%" align="top" alt="Email me"></a></p>
 
-## Things I've built
+<details>
+<summary>Read this page as text</summary>
+
+### Things I've built
 
 **[LLM Project Generator](https://github.com/Talhaahmad9/llm-project-generator)** is a Python package that sets up a tested chatbot project with one command. It works with Groq, Google Gemini, OpenAI and Anthropic Claude, and it's on [PyPI](https://pypi.org/project/llm-project-generator/).
 
@@ -20,16 +23,18 @@ uvx llm-project-generator init my-chatbot
 
 **[Stow](https://github.com/Talhaahmad9/stow)** is an Android app for saving notes and photos quickly and sorting them later. I built it to learn React Native, and it runs on my own phone.
 
-## What I work with
+### What I work with
 
 - **Web:** Next.js, React, TypeScript, Node.js, Tailwind CSS, Socket.IO
 - **AI:** Python, LangGraph, LangChain, Pydantic AI, Gemini, OpenAI, Anthropic, Groq
 - **Data:** PostgreSQL, MongoDB, Supabase
 - **Hosting and testing:** Vercel, Railway, GitHub Actions, pytest
 
-## Hackathons
+### Hackathons
 
 - First place, Hackfest × Datathon 2026 (GenAI module), IBA Karachi, 88/100
 - First place, Guilty By Data, FAST-NUCES Karachi, 836/1000
 
 Both were won as part of a team.
+
+</details>
