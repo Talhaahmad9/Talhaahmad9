@@ -12,6 +12,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-talha--ahmad9-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/talha-ahmad9)
 [![Email](https://img.shields.io/badge/Email-hi.talhaahmad%40gmail.com-fca311?style=for-the-badge&logo=gmail&logoColor=000)](mailto:hi.talhaahmad@gmail.com)
 
+<a href="https://youtu.be/jftCSH81yEU"><img src="assets/intro-video.png" width="640" alt="Watch my 38-second intro video: From idea to launch" /></a>
+
 </div>
 
 ---
